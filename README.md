@@ -168,4 +168,4 @@ This repository intentionally contains **no passwords, API keys, tokens or perso
 
 ## License
 
-[MIT](./LICENSE) - replace `COPYRIGHT_HOLDER` with the legal owner before distribution.
+[MIT](./LICENSE) © 2026 benikalonga. Free to use, copy, modify, merge, publish, distribute, sublicense and sell, for any purpose, provided the copyright and licence notice are kept.
